@@ -1,0 +1,23 @@
+name: Keep the privacy policy
+on:
+  push:
+    paths:
+      - '.github/workflows/pdf.yml'
+permissions:
+  contents: write
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - run: git clone --depth 1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" repo
+      - working-directory: repo
+        run: |
+          mkdir -p wp-content/uploads/2022/08
+          U="https://bozcaadacazfestivali.com/wp-content/uploads/2022/08/3dots-KVKK-Aydinlatma-Metni.pdf"
+          curl -sL -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36" -H "Accept: application/pdf,*/*" -o wp-content/uploads/2022/08/3dots-KVKK-Aydinlatma-Metni.pdf -w "%{http_code} %{content_type} %{url_effective}\n" "$U" > pdf-log.txt 2>&1 || true
+          head -c 8 wp-content/uploads/2022/08/3dots-KVKK-Aydinlatma-Metni.pdf | od -c | head -1 >> pdf-log.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Keep the privacy policy PDF at its old address"
+          git push
