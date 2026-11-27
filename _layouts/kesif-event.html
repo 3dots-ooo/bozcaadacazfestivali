@@ -1,0 +1,21 @@
+---
+layout: default
+section: kesif
+---
+<article class="detail">
+  <a class="back" href="{{ '/kesif/' | relative_url }}#program">‹ KEŞİF 2026</a>
+  <div class="detail-grid">
+    <figure class="detail-media"><img src="{{ page.photo | relative_url }}" alt="{{ page.title }}"></figure>
+    <div class="detail-text">
+      <h1 class="detail-title">{{ page.title }}</h1>
+      {%- if page.subtitle != "" %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+      <dl class="event-facts">
+        {%- if page.host != "" %}<dt>Yürütücü</dt><dd>{{ page.host }}</dd>{% endif -%}
+        {%- if page.duration != "" %}<dt>Süre</dt><dd>{{ page.duration }}</dd>{% endif -%}
+        {%- if page.capacity != "" %}<dt>Kapasite</dt><dd>{{ page.capacity }}</dd>{% endif -%}
+        {%- if page.entry != "" %}<dt>Katılım</dt><dd>{{ page.entry }}</dd>{% endif -%}
+      </dl>
+      <div class="prose-left">{{ content }}</div>
+    </div>
+  </div>
+</article>

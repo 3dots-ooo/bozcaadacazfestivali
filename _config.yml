@@ -1,0 +1,22 @@
+# Site settings
+title: Bozcaada Caz Festivali
+url: "https://bozcaadacazfestivali.com"
+# While the site is previewed at www.3dots.ooo/bozcaadacazfestivali this is "/bozcaadacazfestivali".
+# Once bozcaadacazfestivali.com points here, it becomes "".
+baseurl: "/bozcaadacazfestivali"
+timezone: Europe/Istanbul
+permalink: pretty
+markdown: kramdown
+collections:
+  artists:
+    output: true
+    permalink: /artist/:name/
+  kesif:
+    output: true
+    permalink: /kesif-programi/:name/
+defaults:
+  - scope: {path: "", type: artists}
+    values: {layout: artist, lang: tr}
+  - scope: {path: "", type: kesif}
+    values: {layout: kesif-event, lang: tr}
+exclude: [README.md, _scrape, media-list.txt]

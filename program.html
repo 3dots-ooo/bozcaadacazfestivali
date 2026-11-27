@@ -1,0 +1,39 @@
+---
+layout: "default"
+lang: "tr"
+title: "Program"
+section: "program"
+alt: "/en/program/"
+permalink: "/program/"
+---
+<section class="page-head blue">
+  <h1 class="page-title">Program</h1>
+  <p>4-5-6 Eylül 2026, Bozcaada</p>
+</section>
+<section class="page-body program">
+{%- assign list = site.artists | sort: "order" -%}
+  <div class="day">
+    <h2 class="label big">4 Eylül <span>Cuma</span></h2>
+    <ul class="cards">
+    {%- for a in list %}{% if a.day == "4" %}
+      <li><a href="{{ a.url | relative_url }}"><img src="{{ a.photo | relative_url }}" alt="" loading="lazy"><h3>{{ a.title }}</h3><p>{{ a.venue }}</p></a></li>
+    {%- endif %}{% endfor %}
+    </ul>
+  </div>
+  <div class="day">
+    <h2 class="label big">5 Eylül <span>Cumartesi</span></h2>
+    <ul class="cards">
+    {%- for a in list %}{% if a.day == "5" %}
+      <li><a href="{{ a.url | relative_url }}"><img src="{{ a.photo | relative_url }}" alt="" loading="lazy"><h3>{{ a.title }}</h3><p>{{ a.venue }}</p></a></li>
+    {%- endif %}{% endfor %}
+    </ul>
+  </div>
+  <div class="day">
+    <h2 class="label big">6 Eylül <span>Pazar</span></h2>
+    <ul class="cards">
+    {%- for a in list %}{% if a.day == "6" %}
+      <li><a href="{{ a.url | relative_url }}"><img src="{{ a.photo | relative_url }}" alt="" loading="lazy"><h3>{{ a.title }}</h3><p>{{ a.venue }}</p></a></li>
+    {%- endif %}{% endfor %}
+    </ul>
+  </div>
+</section>

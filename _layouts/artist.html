@@ -1,0 +1,21 @@
+---
+layout: default
+section: program
+---
+{%- assign list = site.artists | sort: "order" -%}
+{%- assign i = 0 -%}{%- for a in list %}{% if a.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor -%}
+<article class="detail">
+  <a class="back" href="{{ '/program/' | relative_url }}">‹ Program</a>
+  <div class="detail-grid">
+    <figure class="detail-media"><img src="{{ page.photo | relative_url }}" alt="{{ page.title }}"></figure>
+    <div class="detail-text">
+      <h1 class="detail-title">{{ page.title }}</h1>
+      <p class="facts"><span>{{ page.venue }}</span><span>{{ page.date_text }}</span></p>
+      <div class="prose-left">{{ content }}</div>
+      <nav class="pager">
+        {%- if i > 0 %}{% assign pi = i | minus: 1 %}{% assign prev = list[pi] %}<a href="{{ prev.url | relative_url }}">‹ {{ prev.title }}</a>{% endif -%}
+        {%- assign n = i | plus: 1 %}{% if n < list.size %}{% assign next = list[n] %}<a class="next" href="{{ next.url | relative_url }}">{{ next.title }} ›</a>{% endif -%}
+      </nav>
+    </div>
+  </div>
+</article>

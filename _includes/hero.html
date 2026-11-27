@@ -1,0 +1,8 @@
+<section class="hero{% if include.tall %} hero--tall{% endif %}">
+  <img class="hero-bg" src="{{ include.image | relative_url }}" alt="" fetchpriority="high">
+  <div class="hero-text">
+    {%- if include.kicker %}<p class="hero-kicker">{{ include.kicker }}</p>{% endif -%}
+    <h1 class="hero-title">{{ include.title }}</h1>
+    {%- if include.sub %}<p class="hero-sub">{{ include.sub }}</p>{% endif -%}
+  </div>
+</section>

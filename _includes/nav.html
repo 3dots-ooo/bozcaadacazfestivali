@@ -1,0 +1,18 @@
+{%- if page.lang == "en" -%}
+{%- assign items = "festival|/en/festival/|FESTIVAL,10.yil|/en/10.yil/|10TH YEAR,program|/en/program/|PROGRAM,kesif|/en/kesif/|KEŞİF,ekip|/en/ekip/|TEAM,iletisim|/en/iletisim/|CONTACT" | split: "," -%}
+{%- assign home = "/en/home/" -%}{%- assign brand = "BOZCAADA JAZZ FESTIVAL" -%}{%- assign menu = "Menu" -%}
+{%- else -%}
+{%- assign items = "festival|/festival/|FESTİVAL,10.yil|/10.yil/|10.YIL,program|/program/|PROGRAM,kesif|/kesif/|KEŞİF,ekip|/ekip/|EKİP,iletisim|/iletisim/|İLETİŞİM" | split: "," -%}
+{%- assign home = "/" -%}{%- assign brand = "BOZCAADA CAZ FESTİVALİ" -%}{%- assign menu = "Menü" -%}
+{%- endif -%}
+<header class="site-header" data-header>
+  <a class="brand" href="{{ home | relative_url }}">{{ brand }}</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu>{{ menu }}</button>
+  <nav class="site-nav" id="site-nav" aria-label="Main">
+    {%- for it in items -%}{%- assign p = it | split: "|" -%}
+    <a href="{{ p[1] | relative_url }}"{% if page.section == p[0] %} aria-current="page"{% endif %}>{{ p[2] }}</a>
+    {%- endfor -%}
+    {%- if page.lang == "en" -%}<a class="lang" href="{{ page.alt | default: '/' | relative_url }}" lang="tr">TR</a>
+    {%- else -%}<a class="lang" href="{{ page.alt | default: '/en/home/' | relative_url }}" lang="en">EN</a>{%- endif -%}
+  </nav>
+</header>
