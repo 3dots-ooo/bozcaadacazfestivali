@@ -1,0 +1,46 @@
+== ns94.kebirhost.com (the domain's own DNS)
+ns40.kebirhost.com. hostmaster.bozcaadacazfestivali.com. 2026113004 3600 3600 1209600 1800
+185.199.109.153
+185.199.111.153
+185.199.108.153
+185.199.110.153
+3dots-ooo.github.io.
+5 ALT1.ASPMX.L.GOOGLE.COM.
+10 ALT3.ASPMX.L.GOOGLE.COM.
+wildcard.eventpaypro.com.
+== ns95.kebirhost.com (the domain's own DNS)
+ns40.kebirhost.com. hostmaster.bozcaadacazfestivali.com. 2026113004 3600 3600 1209600 1800
+185.199.111.153
+185.199.110.153
+185.199.108.153
+185.199.109.153
+3dots-ooo.github.io.
+10 ALT3.ASPMX.L.GOOGLE.COM.
+1 ASPMX.L.GOOGLE.COM.
+wildcard.eventpaypro.com.
+== public resolver 8.8.8.8
+bozcaadacazfestivali.com. 3600	IN	A	185.199.111.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.109.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.110.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.108.153
+www.bozcaadacazfestivali.com. 3600 IN	CNAME	3dots-ooo.github.io.
+== public resolver 1.1.1.1
+bozcaadacazfestivali.com. 3600	IN	A	185.199.110.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.111.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.108.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.109.153
+www.bozcaadacazfestivali.com. 3600 IN	CNAME	3dots-ooo.github.io.
+== public resolver 9.9.9.9
+bozcaadacazfestivali.com. 3600	IN	A	185.199.110.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.109.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.111.153
+bozcaadacazfestivali.com. 3600	IN	A	185.199.108.153
+www.bozcaadacazfestivali.com. 3600 IN	CNAME	3dots-ooo.github.io.
+== GitHub serving the domain
+HTTP/2 200 
+server: GitHub.com
+content-type: text/html; charset=utf-8
+last-modified: Mon, 30 Nov 2026 21:01:24 GMT
+access-control-allow-origin: *
+etag: "6b0de424-1441"
+== www via GitHub
