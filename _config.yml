@@ -9,14 +9,15 @@ permalink: pretty
 markdown: kramdown
 collections:
   artists:
-    output: true
+    output: false  # 2026 lineup, off the site for now
     permalink: /artist/:name/
   kesif:
-    output: true
+    output: false  # KEŞİF is being restructured, off the site for now
     permalink: /kesif-programi/:name/
 defaults:
   - scope: {path: "", type: artists}
     values: {layout: artist, lang: tr}
   - scope: {path: "", type: kesif}
     values: {layout: kesif-event, lang: tr}
-exclude: [README.md, _scrape, media-list.txt]
+# Off the site for now (2026 pages), kept here to bring back later
+exclude: [README.md, _scrape, media-list.txt, program.html, en/program.html, kesif.html, en/kesif.html, 10-yil.html, en/10-yil.html]

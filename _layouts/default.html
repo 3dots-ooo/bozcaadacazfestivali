@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- if page.lang == "en" %}{% assign sitename = "Bozcaada Jazz Festival" %}{% else %}{% assign sitename = "Bozcaada Caz Festivali" %}{% endif %}
 <title>{% if page.title and page.title != sitename %}{{ page.title }} | {% endif %}{{ sitename }}</title>
-<meta name="description" content="{{ page.description | default: '4-5-6 Eylül 2026, Bozcaada' }}">
+{%- if page.lang == "en" %}{% assign defdesc = "Bozcaada Jazz Festival, every September on the island of Bozcaada." %}{% else %}{% assign defdesc = "Bozcaada Caz Festivali, her Eylül Bozcaada’da." %}{% endif %}
+<meta name="description" content="{{ page.description | default: defdesc }}">
 <meta property="og:title" content="{{ page.title | default: sitename }}">
 <meta property="og:image" content="{{ page.image | default: '/media/LznBAOzNR85PVRhUZtbqBQ34GE.jpg' | absolute_url }}">
 <link rel="icon" href="{{ '/media/favicon.png' | relative_url }}">
