@@ -1,0 +1,26 @@
+name: One-off DNS check for the domain move
+on:
+  push:
+    paths: ['.github/workflows/dns-check.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look up the domain
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq whois dnsutils >/dev/null
+          mkdir -p _dns
+          D=bozcaadacazfestivali.com
+          {
+            echo "== WHOIS"; whois $D | grep -iE "registrar|name server|nameserver|creation|expir|registrant|status" | head -40
+            for t in NS SOA A AAAA CNAME MX TXT CAA; do echo "== $t $D"; dig +short $t $D; done
+            for h in www bilet mail; do echo "== $h.$D (CNAME/A)"; dig +short CNAME $h.$D; dig +short A $h.$D; done
+            echo "== TXT _dmarc"; dig +short TXT _dmarc.$D
+            echo "== TXT google._domainkey"; dig +short TXT google._domainkey.$D
+            echo "== HTTP headers of the live site"; curl -sI https://$D | head -20; curl -sI https://www.$D | head -12
+          } > _dns/report.txt 2>&1
+          git config user.name "dns-check"; git config user.email "dns-check@users.noreply.github.com"
+          git add _dns/report.txt && git commit -m "DNS report (temporary)" && git push
