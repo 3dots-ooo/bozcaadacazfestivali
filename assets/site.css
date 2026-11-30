@@ -40,8 +40,8 @@ p{margin:0 0 1em}
 .home-logo{margin:0;line-height:0}
 .home-logo img{width:min(560px,80vw);height:auto;margin:0 auto}
 .home-sub{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:clamp(1.05rem,2.2vw,1.6rem);margin:1.4rem 0 0}
-.sponsor-label{font-family:var(--display);font-weight:700;font-size:.75rem;letter-spacing:.12em;margin:2rem 0 .4rem}
-.sponsor-logo{width:min(150px,40vw);height:auto}
+.sponsor-label{font-family:var(--display);font-weight:700;font-size:.9rem;letter-spacing:.12em;margin:2.25rem 0 .55rem}
+.sponsor-logo{width:min(220px,52vw);height:auto}
 
 /* text */
 .section-title{font-family:var(--display);font-weight:500;color:var(--ink);text-align:center;font-size:clamp(1.45rem,2.8vw,2rem);line-height:1.2;letter-spacing:-.005em;margin:0 0 2.25rem}
