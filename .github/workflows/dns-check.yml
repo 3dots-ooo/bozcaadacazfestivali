@@ -1,0 +1,23 @@
+name: One-off DNS check after the switch
+on:
+  push:
+    paths: ['.github/workflows/dns-check.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look up the domain
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq dnsutils >/dev/null
+          mkdir -p _dns; D=bozcaadacazfestivali.com
+          {
+            for ns in ns94.kebirhost.com ns95.kebirhost.com; do echo "== $ns (the domain's own DNS)"; dig +short SOA $D @$ns; dig +short A $D @$ns; dig +short CNAME www.$D @$ns; dig +short MX $D @$ns | head -2; dig +short CNAME bilet.$D @$ns; done
+            for r in 8.8.8.8 1.1.1.1 9.9.9.9; do echo "== public resolver $r"; dig +noall +answer A $D @$r; dig +noall +answer CNAME www.$D @$r; done
+            echo "== GitHub serving the domain"; curl -sI --resolve $D:443:185.199.108.153 https://$D/ | head -6
+            echo "== www via GitHub"; curl -sI --resolve www.$D:443:185.199.108.153 https://www.$D/ | head -6
+          } > _dns/report.txt 2>&1
+          git config user.name "dns-check"; git config user.email "dns-check@users.noreply.github.com"
+          git add _dns/report.txt && git commit -m "DNS report (temporary)" && git push
