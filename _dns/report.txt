@@ -1,0 +1,107 @@
+== WHOIS
+   Registrar WHOIS Server: whois.apiname.com
+   Registrar URL: http://www.apiname.com
+   Creation Date: 2016-12-19T09:38:03Z
+   Registry Expiry Date: 2027-12-19T09:38:03Z
+   Registrar: Atak Domain Bilgi Teknolojileri A.S.
+   Registrar IANA ID: 1601
+   Registrar Abuse Contact Email: domain@apiname.com
+   Registrar Abuse Contact Phone: +90.2623259222
+   Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+   Name Server: NS94.KEBIRHOST.COM
+   Name Server: NS95.KEBIRHOST.COM
+For more information on Whois status codes, please visit https://icann.org/epp
+NOTICE: The expiration date displayed in this record is the date the
+registrar's sponsorship of the domain name registration in the registry is
+currently set to expire. This date does not necessarily reflect the expiration
+date of the domain name registrant's agreement with the sponsoring
+registrar.  Users may consult the sponsoring registrar's Whois database to
+view the registrar's reported date of expiration for this registration.
+Registrars.
+Registrar WHOIS Server: whois.apiname.com
+Registrar URL: http://apiname.com
+Creation Date: 2016-12-19T09:38:03Z
+Registrar Registration Expiration Date: 2027-12-19T09:38:03Z
+Registrar: Atak Domain
+Registrar IANA ID: 1601
+Registrar Abuse Contact Email: domain@apiname.com
+Registrar Abuse Contact Phone: +90.2623259222
+Domain Status: http://www.icann.org/epp#clientTransferProhibited
+Registry Registrant ID: DNA-DN-12121670
+Registrant Name: Emre Otlu
+Registrant Organization: Turkey
+Registrant Street: Turkey
+Registrant Street: Turkey
+Registrant Street: Turkey
+Registrant City: Turkey
+Registrant State/Province: Turkey
+Registrant Postal Code: 00000
+Registrant Country: TR
+Registrant Phone: +90.00000000000
+Registrant Phone Ext:
+== NS bozcaadacazfestivali.com
+ns94.kebirhost.com.
+ns95.kebirhost.com.
+== SOA bozcaadacazfestivali.com
+ns40.kebirhost.com. hostmaster.bozcaadacazfestivali.com. 2026092101 3600 3600 1209600 1800
+== A bozcaadacazfestivali.com
+31.43.160.6
+31.43.161.6
+== AAAA bozcaadacazfestivali.com
+== CNAME bozcaadacazfestivali.com
+== MX bozcaadacazfestivali.com
+5 ALT2.ASPMX.L.GOOGLE.com.
+5 ALT1.ASPMX.L.GOOGLE.com.
+1 ASPMX.L.GOOGLE.com.
+10 ALT3.ASPMX.L.GOOGLE.com.
+10 ALT4.ASPMX.L.GOOGLE.com.
+== TXT bozcaadacazfestivali.com
+"v=spf1 a mx ip4:168.119.78.242 ip6:2a01:4f8:251:30e3:0:0:0:2 ~all"
+== CAA bozcaadacazfestivali.com
+== www.bozcaadacazfestivali.com (CNAME/A)
+sites.framer.app.
+sites.framer.app.
+31.43.161.6
+31.43.160.6
+== bilet.bozcaadacazfestivali.com (CNAME/A)
+wildcard.eventpaypro.com.
+wildcard.eventpaypro.com.
+172.67.72.79
+104.26.3.180
+104.26.2.180
+== mail.bozcaadacazfestivali.com (CNAME/A)
+bozcaadacazfestivali.com.
+bozcaadacazfestivali.com.
+31.43.160.6
+31.43.161.6
+== TXT _dmarc
+"v=DMARC1; p=quarantine; rua=mailto:bozcaada@bozcaadacazfestivali.com; ruf=mailto:bozcaada@bozcaadacazfestivali.com; fo=1"
+== TXT google._domainkey
+== HTTP headers of the live site
+HTTP/2 200 
+alt-svc: h3=":443"; ma=2592000
+cache-control: public, max-age=0, must-revalidate
+content-type: text/html
+date: Mon, 30 Nov 2026 15:11:27 GMT
+etag: "d63111899fcabdb4ac4894970ba2d6a5"
+framer-site-id: bd85495134a6a934fa0b7816abb2bf97ce150de167daefb6852c43ef8b388eb9
+last-modified: Tue, 29 Sep 2026 11:30:03 GMT
+link: <https://framerusercontent.com>; rel="preconnect", <https://framerusercontent.com>; rel="preconnect"; crossorigin=""
+server: Framer/0a675d1
+server-timing: region;desc="us-east-1", cache;desc="not-cached", ssg-status;desc="optimized", version;desc="0a675d1", instance;desc="67d240c", route;desc="id=augiA20Il&locale=default", country;desc="US"
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding, Accept
+x-content-type-options: nosniff
+content-length: 218914
+
+HTTP/2 308 
+alt-svc: h3=":443"; ma=2592000
+cache-control: public, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Mon, 30 Nov 2026 15:11:27 GMT
+location: https://bozcaadacazfestivali.com/
+server: Framer/0a675d1
+strict-transport-security: max-age=31536000
+vary: Framer-Navigation
+x-content-type-options: nosniff
+
