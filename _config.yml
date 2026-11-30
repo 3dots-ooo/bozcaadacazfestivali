@@ -3,7 +3,7 @@ title: Bozcaada Caz Festivali
 url: "https://bozcaadacazfestivali.com"
 # While the site is previewed at www.3dots.ooo/bozcaadacazfestivali this is "/bozcaadacazfestivali".
 # Once bozcaadacazfestivali.com points here, it becomes "".
-baseurl: "/bozcaadacazfestivali"
+baseurl: ""
 timezone: Europe/Istanbul
 permalink: pretty
 markdown: kramdown
