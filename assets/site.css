@@ -37,6 +37,8 @@ p{margin:0 0 1em}
 .home-hero-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;padding:4rem var(--gutter) 2.5rem;width:100%}
 .title-art{width:min(560px,82vw);height:auto}
 .home-title{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:.01em;font-size:clamp(3rem,9vw,7.5rem);margin:0}
+.home-logo{margin:0;line-height:0}
+.home-logo img{width:min(560px,80vw);height:auto;margin:0 auto}
 .home-sub{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:clamp(1.05rem,2.2vw,1.6rem);margin:1.4rem 0 0}
 .sponsor-label{font-family:var(--display);font-weight:700;font-size:.75rem;letter-spacing:.12em;margin:2rem 0 .4rem}
 .sponsor-logo{width:min(150px,40vw);height:auto}
