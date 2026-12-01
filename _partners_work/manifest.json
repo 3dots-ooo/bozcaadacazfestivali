@@ -397,5 +397,159 @@
   "name": "calling",
   "file": "medya-09.png",
   "src": "images (3).png"
+ },
+ "icerik-partnerleri-01": {
+  "section": "icerik-partnerleri",
+  "idx": 1,
+  "name": "Ahanda Fotoğraf Topluluğu",
+  "file": "icerik-partnerleri-01.png",
+  "src": "Ahanda_Fotoğraf_Topluluğu.png"
+ },
+ "icerik-partnerleri-02": {
+  "section": "icerik-partnerleri",
+  "idx": 2,
+  "name": "Alarko",
+  "file": "icerik-partnerleri-02.png",
+  "src": "alarko.png"
+ },
+ "icerik-partnerleri-04": {
+  "section": "icerik-partnerleri",
+  "idx": 4,
+  "name": "Arayüz",
+  "file": "icerik-partnerleri-04.png",
+  "src": "Arayüz_Kampanyası_güncel.png"
+ },
+ "icerik-partnerleri-05": {
+  "section": "icerik-partnerleri",
+  "idx": 5,
+  "name": "BOVA",
+  "file": "icerik-partnerleri-05.png",
+  "src": "Bova_Logo_Tasarım.png"
+ },
+ "icerik-partnerleri-07": {
+  "section": "icerik-partnerleri",
+  "idx": 7,
+  "name": "Erişilebilir Her Şey",
+  "file": "icerik-partnerleri-07.png",
+  "src": "Erişilebilir_Her_Şey__SebenSerim_.jpg"
+ },
+ "icerik-partnerleri-08": {
+  "section": "icerik-partnerleri",
+  "idx": 8,
+  "name": "Evla",
+  "file": "icerik-partnerleri-08.png",
+  "src": "Evla-Renkli.png"
+ },
+ "icerik-partnerleri-09": {
+  "section": "icerik-partnerleri",
+  "idx": 9,
+  "name": "Girişimcilik Vakfı",
+  "file": "icerik-partnerleri-09.png",
+  "src": "Girişimcilik_Vakfı.png"
+ },
+ "icerik-partnerleri-10": {
+  "section": "icerik-partnerleri",
+  "idx": 10,
+  "name": "GRID",
+  "file": "icerik-partnerleri-10.png",
+  "src": "GRID.png"
+ },
+ "icerik-partnerleri-11": {
+  "section": "icerik-partnerleri",
+  "idx": 11,
+  "name": "Habitat Derneği",
+  "file": "icerik-partnerleri-11.png",
+  "src": "Habitat_Derneği.png"
+ },
+ "icerik-partnerleri-12": {
+  "section": "icerik-partnerleri",
+  "idx": 12,
+  "name": "itworks!",
+  "file": "icerik-partnerleri-12.png",
+  "src": "itworks.png"
+ },
+ "icerik-partnerleri-13": {
+  "section": "icerik-partnerleri",
+  "idx": 13,
+  "name": "Kuş Kolektifi",
+  "file": "icerik-partnerleri-13.png",
+  "src": "Kuş_Kolektifi.png"
+ },
+ "icerik-partnerleri-22": {
+  "section": "icerik-partnerleri",
+  "idx": 22,
+  "name": "Türkiye Caz Ağı",
+  "file": "icerik-partnerleri-22.png",
+  "src": "Copy_of_Logo-01.png"
+ },
+ "icerik-partnerleri-14": {
+  "section": "icerik-partnerleri",
+  "idx": 14,
+  "name": "Levo’nun Tavernası",
+  "file": "icerik-partnerleri-14.png",
+  "src": "levonun-tavernasi-logo.jpg"
+ },
+ "icerik-partnerleri-15": {
+  "section": "icerik-partnerleri",
+  "idx": 15,
+  "name": "mezopArt",
+  "file": "icerik-partnerleri-15.png",
+  "src": "Mezopart.png"
+ },
+ "icerik-partnerleri-16": {
+  "section": "icerik-partnerleri",
+  "idx": 16,
+  "name": "Mutlu Seramik",
+  "file": "icerik-partnerleri-16.png",
+  "src": "Mutlu_Seramik.png"
+ },
+ "icerik-partnerleri-17": {
+  "section": "icerik-partnerleri",
+  "idx": 17,
+  "name": "MüzikBiz Derneği",
+  "file": "icerik-partnerleri-17.png",
+  "src": "MüzikBiz_Derneği.jpg"
+ },
+ "icerik-partnerleri-18": {
+  "section": "icerik-partnerleri",
+  "idx": 18,
+  "name": "Onaranlar Kulübü",
+  "file": "icerik-partnerleri-18.png",
+  "src": "Onaranlar_Kulübü.png"
+ },
+ "icerik-partnerleri-19": {
+  "section": "icerik-partnerleri",
+  "idx": 19,
+  "name": "pakt",
+  "file": "icerik-partnerleri-19.png",
+  "src": "Pakt_logo_26m.png"
+ },
+ "icerik-partnerleri-20": {
+  "section": "icerik-partnerleri",
+  "idx": 20,
+  "name": "Pantagruel",
+  "file": "icerik-partnerleri-20.png",
+  "src": "Pantagruel.JPG"
+ },
+ "icerik-partnerleri-21": {
+  "section": "icerik-partnerleri",
+  "idx": 21,
+  "name": "The Philosophy Works",
+  "file": "icerik-partnerleri-21.png",
+  "src": "Philosophy_Works.jpg"
+ },
+ "icerik-partnerleri-23": {
+  "section": "icerik-partnerleri",
+  "idx": 23,
+  "name": "Şokopop",
+  "file": "icerik-partnerleri-23.png",
+  "src": "Şokopop.png"
+ },
+ "icerik-partnerleri-24": {
+  "section": "icerik-partnerleri",
+  "idx": 24,
+  "name": "Troia Bağ Yolu",
+  "file": "icerik-partnerleri-24.png",
+  "src": "Troia_Bağ_Yolu.pdf"
  }
 }
