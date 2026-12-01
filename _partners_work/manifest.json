@@ -250,5 +250,47 @@
   "name": "Kedi Tapas Lounge",
   "file": "mekan-06.png",
   "src": "kedi.png"
+ },
+ "bilet-01": {
+  "section": "bilet",
+  "idx": 1,
+  "name": "Paribu Pass",
+  "file": "bilet-01.svg",
+  "src": "Paribu_Pass_Logotype_Siyah.svg"
+ },
+ "bilet-05": {
+  "section": "bilet",
+  "idx": 5,
+  "name": "Bubilet",
+  "file": "bilet-05.svg",
+  "src": "Copy_of_Copy_of_Bubilet_Inline_Digital_Green.svg"
+ },
+ "bilet-04": {
+  "section": "bilet",
+  "idx": 4,
+  "name": "Tickets on Bugece",
+  "file": "bilet-04.png",
+  "src": "3.png"
+ },
+ "bilet-06": {
+  "section": "bilet",
+  "idx": 6,
+  "name": "Biletix",
+  "file": "bilet-06.png",
+  "src": "biletix_inv.png"
+ },
+ "bilet-07": {
+  "section": "bilet",
+  "idx": 7,
+  "name": "Biletino",
+  "file": "bilet-07.png",
+  "src": "biletino_logo_black_1080w.png"
+ },
+ "bilet-02": {
+  "section": "bilet",
+  "idx": 2,
+  "name": "EventPay Pro",
+  "file": "bilet-02.png",
+  "src": "EventPay.png"
  }
 }
