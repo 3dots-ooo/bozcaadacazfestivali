@@ -1,0 +1,170 @@
+{
+ "katkilariyla-01": {
+  "section": "katkilariyla",
+  "idx": 1,
+  "name": "T.C. Kültür ve Turizm Bakanlığı",
+  "file": "katkilariyla-01.png",
+  "src": "Copy_of_logo_ktb_orta_türkçe.png"
+ },
+ "katkilariyla-02": {
+  "section": "katkilariyla",
+  "idx": 2,
+  "name": "Go Türkiye",
+  "file": "katkilariyla-02.svg",
+  "src": "GoTurkiye_red_TR-01.svg"
+ },
+ "ana-sponsor-01": {
+  "section": "ana-sponsor",
+  "idx": 1,
+  "name": "Paribu",
+  "file": "ana-sponsor-01.svg",
+  "src": "wY3cBWE7bDAgWdTCyC2KcCBeU9k.svg"
+ },
+ "teknoloji-01": {
+  "section": "teknoloji",
+  "idx": 1,
+  "name": "Google Gemini",
+  "file": "teknoloji-01.png",
+  "src": "Copy_of_Copy_of_Google_Gemini-26__2__ai.bin"
+ },
+ "tesekkurler-01": {
+  "section": "tesekkurler",
+  "idx": 1,
+  "name": "T.C. Bozcaada Kaymakamlığı",
+  "file": "tesekkurler-01.png",
+  "src": "Copy_of_LOGO_Bozcaada_Kaymakamlıg_ı.png"
+ },
+ "tesekkurler-02": {
+  "section": "tesekkurler",
+  "idx": 2,
+  "name": "Bozcaada Belediyesi",
+  "file": "tesekkurler-02.png",
+  "src": "2CANAKKALE-BOZCAADA.png"
+ },
+ "organizasyon-01": {
+  "section": "organizasyon",
+  "idx": 1,
+  "name": "3dots",
+  "file": "organizasyon-01.png",
+  "src": "3_dots_logo.png"
+ },
+ "organizasyon-02": {
+  "section": "organizasyon",
+  "idx": 2,
+  "name": "KEŞİF",
+  "file": "organizasyon-02.png",
+  "src": "Keşif_Ana_logo.png"
+ },
+ "organizasyon-03": {
+  "section": "organizasyon",
+  "idx": 3,
+  "name": "alla turca",
+  "file": "organizasyon-03.png",
+  "src": "allaturca_logo.png"
+ },
+ "festival-sponsorlari-02": {
+  "section": "festival-sponsorlari",
+  "idx": 2,
+  "name": "Volkswagen",
+  "file": "festival-sponsorlari-02.png",
+  "src": "2_VW_Yeni_Logo.png"
+ },
+ "festival-sponsorlari-03": {
+  "section": "festival-sponsorlari",
+  "idx": 3,
+  "name": "Brothers",
+  "file": "festival-sponsorlari-03.png",
+  "src": "brothers_son_logo-06.png"
+ },
+ "festival-sponsorlari-04": {
+  "section": "festival-sponsorlari",
+  "idx": 4,
+  "name": "Tchibo",
+  "file": "festival-sponsorlari-04.png",
+  "src": "Logo_Horizontal_DarkGold.png"
+ },
+ "festival-sponsorlari-05": {
+  "section": "festival-sponsorlari",
+  "idx": 5,
+  "name": "Caudalie",
+  "file": "festival-sponsorlari-05.png",
+  "src": "Copy_of_Copy_of_4_CAUDALIE_NewLogo-PURPLE__1_.png"
+ },
+ "festival-sponsorlari-06": {
+  "section": "festival-sponsorlari",
+  "idx": 6,
+  "name": "Nilky",
+  "file": "festival-sponsorlari-06.png",
+  "src": "nilky-logo-red.png"
+ },
+ "icerik-sponsorlari-01": {
+  "section": "icerik-sponsorlari",
+  "idx": 1,
+  "name": "Edition8",
+  "file": "icerik-sponsorlari-01.svg",
+  "src": "EDITION81.svg"
+ },
+ "icerik-sponsorlari-02": {
+  "section": "icerik-sponsorlari",
+  "idx": 2,
+  "name": "Monroe",
+  "file": "icerik-sponsorlari-02.png",
+  "src": "Monroe-Logotype-Siyah.png"
+ },
+ "festival-sponsorlari-01": {
+  "section": "festival-sponsorlari",
+  "idx": 1,
+  "name": "#KendineHas",
+  "file": "festival-sponsorlari-01.png",
+  "src": "KendineHas-Hashtag-Logo__1_.pdf"
+ },
+ "uluslararasi-01": {
+  "section": "uluslararasi",
+  "idx": 1,
+  "name": "Kingdom of the Netherlands",
+  "file": "uluslararasi-01.png",
+  "src": "netherlands.png"
+ },
+ "uluslararasi-02": {
+  "section": "uluslararasi",
+  "idx": 2,
+  "name": "Institut Français Turquie",
+  "file": "uluslararasi-02.png",
+  "src": "Copy_of_instituefranc_ais.png"
+ },
+ "uluslararasi-03": {
+  "section": "uluslararasi",
+  "idx": 3,
+  "name": "Europe Jazz Network",
+  "file": "uluslararasi-03.png",
+  "src": "Copy_of_LOGO_EJN_trasparent.png"
+ },
+ "uluslararasi-04": {
+  "section": "uluslararasi",
+  "idx": 4,
+  "name": "Jazz Danmark",
+  "file": "uluslararasi-04.png",
+  "src": "Copy_of_jazzdanmark.png"
+ },
+ "uluslararasi-06": {
+  "section": "uluslararasi",
+  "idx": 6,
+  "name": "Jazz Camp for Girls",
+  "file": "uluslararasi-06.png",
+  "src": "Kızlar_ic_in_Caz_Kampı__1_.png"
+ },
+ "uluslararasi-07": {
+  "section": "uluslararasi",
+  "idx": 7,
+  "name": "Keychange",
+  "file": "uluslararasi-07.png",
+  "src": "Copy_of_Keychange_Logo_20190912_RZ_rgb_1000px.jpg"
+ },
+ "uluslararasi-05": {
+  "section": "uluslararasi",
+  "idx": 5,
+  "name": "UN Women",
+  "file": "uluslararasi-05.png",
+  "src": "UN_Women_English_No_Tag_Blue.png"
+ }
+}
