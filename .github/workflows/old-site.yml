@@ -1,0 +1,31 @@
+name: One-off copy of the old partners section
+on:
+  push:
+    paths: ['.github/workflows/old-site.yml']
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the old Framer site directly from Framer
+        run: |
+          D=bozcaadacazfestivali.com; IP=31.43.160.6
+          mkdir -p _old/pages _old/img
+          curl -s --resolve $D:443:$IP https://$D/sitemap.xml -o _old/sitemap.xml || true
+          grep -o '<loc>[^<]*</loc>' _old/sitemap.xml | sed -e 's#<loc>##' -e 's#</loc>##' > _old/urls.txt || true
+          for extra in / /partnerler /en/partnerler /festival /en/festival /en/home; do echo "https://$D$extra" >> _old/urls.txt; done
+          sort -u _old/urls.txt -o _old/urls.txt
+          wc -l _old/urls.txt > _old/log.txt
+          while read u; do p=${u#https://$D}; f=$(echo "x${p}" | sed 's#[^A-Za-z0-9]#_#g'); curl -s --max-time 20 --resolve $D:443:$IP "$u" -o "_old/pages/$f.html"; done < _old/urls.txt
+          grep -il -E "katk|ana sponsor|uluslararas|medya partner|MEDYA PARTNER|KATKILARIYLA" _old/pages/*.html > _old/matches.txt || true
+          echo "matches:" >> _old/log.txt; cat _old/matches.txt >> _old/log.txt
+          # keep only matching pages
+          for f in _old/pages/*.html; do grep -qxF "$f" _old/matches.txt || rm "$f"; done
+          for f in $(cat _old/matches.txt); do grep -o 'https://framerusercontent.com/images/[A-Za-z0-9]*\.[a-z]*' "$f"; done | sort -u > _old/img_urls.txt
+          wc -l _old/img_urls.txt >> _old/log.txt
+          while read u; do curl -s --max-time 30 "$u" -o "_old/img/$(basename "$u")"; done < _old/img_urls.txt
+          du -sh _old >> _old/log.txt
+          git config user.name "old-site-copy"; git config user.email "old-site-copy@users.noreply.github.com"
+          git add _old && git commit -m "Copy of the old partners section (temporary)" && git push
