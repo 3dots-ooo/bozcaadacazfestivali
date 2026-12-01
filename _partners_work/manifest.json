@@ -292,5 +292,110 @@
   "name": "EventPay Pro",
   "file": "bilet-02.png",
   "src": "EventPay.png"
+ },
+ "medya-03": {
+  "section": "medya",
+  "idx": 3,
+  "name": "Artistry of Good",
+  "file": "medya-03.png",
+  "src": "ArtistryofGood_Logo.jpg"
+ },
+ "medya-08": {
+  "section": "medya",
+  "idx": 8,
+  "name": "Cazkolik",
+  "file": "medya-08.png",
+  "src": "cazkolik.png"
+ },
+ "medya-11": {
+  "section": "medya",
+  "idx": 11,
+  "name": "Dark Blue Notes",
+  "file": "medya-11.png",
+  "src": "dbn-dark-logo.png"
+ },
+ "medya-16": {
+  "section": "medya",
+  "idx": 16,
+  "name": "theMagger",
+  "file": "medya-16.png",
+  "src": "theMagger-Logo-1000x206.jpg"
+ },
+ "medya-17": {
+  "section": "medya",
+  "idx": 17,
+  "name": "Uplifers",
+  "file": "medya-17.png",
+  "src": "uplifers_logo_colours-01.png"
+ },
+ "medya-01": {
+  "section": "medya",
+  "idx": 1,
+  "name": "Apaçık Radyo",
+  "file": "medya-01.png",
+  "src": "apac_ıkradyo.png"
+ },
+ "medya-02": {
+  "section": "medya",
+  "idx": 2,
+  "name": "Aposto!",
+  "file": "medya-02.png",
+  "src": "aposto.png"
+ },
+ "medya-05": {
+  "section": "medya",
+  "idx": 5,
+  "name": "bigumigu",
+  "file": "medya-05.png",
+  "src": "bigimugu.png"
+ },
+ "medya-06": {
+  "section": "medya",
+  "idx": 6,
+  "name": "Bozcaada Haber",
+  "file": "medya-06.png",
+  "src": "bozcaada_haber_logo.jpeg"
+ },
+ "medya-07": {
+  "section": "medya",
+  "idx": 7,
+  "name": "Radyo Bozcaada",
+  "file": "medya-07.png",
+  "src": "bozcaadaRadyp.png"
+ },
+ "medya-10": {
+  "section": "medya",
+  "idx": 10,
+  "name": "Es-mi-yor",
+  "file": "medya-10.png",
+  "src": "esmiyorlogo.png"
+ },
+ "medya-12": {
+  "section": "medya",
+  "idx": 12,
+  "name": "Inc.",
+  "file": "medya-12.png",
+  "src": "Inc-Turkiye_100_-yeni_logo_siyah.png"
+ },
+ "medya-13": {
+  "section": "medya",
+  "idx": 13,
+  "name": "Oggusto",
+  "file": "medya-13.png",
+  "src": "oggusto_logo.jpg"
+ },
+ "medya-18": {
+  "section": "medya",
+  "idx": 18,
+  "name": "20’lik",
+  "file": "medya-18.png",
+  "src": "20liklogokırmızı.png"
+ },
+ "medya-09": {
+  "section": "medya",
+  "idx": 9,
+  "name": "calling",
+  "file": "medya-09.png",
+  "src": "images (3).png"
  }
 }
