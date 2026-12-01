@@ -1,6 +1,6 @@
 # Site settings
 title: Bozcaada Caz Festivali
-url: "https://bozcaadacazfestivali.com"
+url: "https://www.bozcaadacazfestivali.com"
 # While the site is previewed at www.3dots.ooo/bozcaadacazfestivali this is "/bozcaadacazfestivali".
 # Once bozcaadacazfestivali.com points here, it becomes "".
 baseurl: ""
