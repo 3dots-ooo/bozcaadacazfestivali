@@ -1,0 +1,401 @@
+# Partner logos (2026). Each section lists its logos in display order.
+- key: "katkilariyla"
+  tr: "Katkılarıyla"
+  en: "With the contribution of"
+  logos:
+    - src: "/media/partners/katkilariyla-01.png"
+      alt: "T.C. Kültür ve Turizm Bakanlığı"
+      w: 142
+      h: 94
+    - src: "/media/partners/katkilariyla-02.png"
+      alt: "Go Türkiye"
+      w: 120
+      h: 84
+- key: "ana-sponsor"
+  tr: "Ana Sponsor"
+  en: "Main Sponsor"
+  logos:
+    - src: "/media/partners/ana-sponsor-01.png"
+      alt: "Paribu"
+      w: 296
+      h: 63
+- key: "festival-sponsorlari"
+  tr: "Festival Sponsorları"
+  en: "Festival Sponsors"
+  logos:
+    - src: "/media/partners/festival-sponsorlari-01.png"
+      alt: "#KendineHas"
+      w: 128
+      h: 26
+    - src: "/media/partners/festival-sponsorlari-02.png"
+      alt: "Volkswagen"
+      w: 65
+      h: 65
+    - src: "/media/partners/festival-sponsorlari-03.png"
+      alt: "Brothers"
+      w: 123
+      h: 24
+    - src: "/media/partners/festival-sponsorlari-04.png"
+      alt: "Tchibo"
+      w: 110
+      h: 38
+    - src: "/media/partners/festival-sponsorlari-05.png"
+      alt: "Caudalie"
+      w: 145
+      h: 38
+    - src: "/media/partners/festival-sponsorlari-06.png"
+      alt: "Nilky"
+      w: 94
+      h: 62
+- key: "teknoloji"
+  tr: "Teknoloji Destekçisi"
+  en: "Technology Supporter"
+  logos:
+    - src: "/media/partners/teknoloji-01.png"
+      alt: "Google Gemini"
+      w: 205
+      h: 37
+- key: "tesekkurler"
+  tr: "Teşekkürler"
+  en: "With Thanks to"
+  logos:
+    - src: "/media/partners/tesekkurler-01.png"
+      alt: "T.C. Bozcaada Kaymakamlığı"
+      w: 92
+      h: 67
+    - src: "/media/partners/tesekkurler-02.png"
+      alt: "Bozcaada Belediyesi"
+      w: 78
+      h: 79
+- key: "uluslararasi"
+  tr: "Uluslararası Partnerler"
+  en: "International Partners"
+  logos:
+    - src: "/media/partners/uluslararasi-01.png"
+      alt: "Kingdom of the Netherlands"
+      w: 92
+      h: 44
+    - src: "/media/partners/uluslararasi-02.png"
+      alt: "Institut Français Turquie"
+      w: 107
+      h: 76
+    - src: "/media/partners/uluslararasi-03.png"
+      alt: "Europe Jazz Network"
+      w: 90
+      h: 30
+    - src: "/media/partners/uluslararasi-04.png"
+      alt: "Jazz Danmark"
+      w: 91
+      h: 36
+    - src: "/media/partners/uluslararasi-05.png"
+      alt: "UN Women"
+      w: 90
+      h: 32
+    - src: "/media/partners/uluslararasi-06.png"
+      alt: "Jazz Camp for Girls"
+      w: 99
+      h: 46
+    - src: "/media/partners/uluslararasi-07.png"
+      alt: "Keychange"
+      w: 111
+      h: 50
+- key: "destekciler"
+  tr: "Destekçiler"
+  en: "Supporters"
+  logos:
+    - src: "/media/partners/destekciler-01.png"
+      alt: "H2O United"
+      w: 69
+      h: 39
+    - src: "/media/partners/destekciler-02.png"
+      alt: "Bozcaada App"
+      w: 86
+      h: 26
+    - src: "/media/partners/destekciler-03.png"
+      alt: "Bozca Live Ada"
+      w: 68
+      h: 63
+    - src: "/media/partners/destekciler-04.png"
+      alt: "MyClause"
+      w: 84
+      h: 37
+    - src: "/media/partners/destekciler-05.png"
+      alt: "Voxvil"
+      w: 76
+      h: 43
+    - src: "/media/partners/destekciler-06.png"
+      alt: "PaperStreet"
+      w: 98
+      h: 24
+    - src: "/media/partners/destekciler-07.png"
+      alt: "WilusaTur"
+      w: 81
+      h: 34
+    - src: "/media/partners/destekciler-08.png"
+      alt: "3pmetrics"
+      w: 97
+      h: 41
+- key: "icerik-sponsorlari"
+  tr: "İçerik Sponsorları"
+  en: "Content Sponsors"
+  logos:
+    - src: "/media/partners/icerik-sponsorlari-01.png"
+      alt: "Edition8"
+      w: 129
+      h: 25
+    - src: "/media/partners/icerik-sponsorlari-02.png"
+      alt: "Monroe"
+      w: 151
+      h: 43
+- key: "icerik-partnerleri"
+  tr: "İçerik Partnerleri"
+  en: "Content Partners"
+  logos:
+    - src: "/media/partners/icerik-partnerleri-01.png"
+      alt: "Ahan da Fotoğraf"
+      w: 66
+      h: 78
+    - src: "/media/partners/icerik-partnerleri-02.png"
+      alt: "Alarko"
+      w: 79
+      h: 21
+    - src: "/media/partners/icerik-partnerleri-03.png"
+      alt: "Alethina"
+      w: 73
+      h: 23
+    - src: "/media/partners/icerik-partnerleri-04.png"
+      alt: "Arayüz"
+      w: 92
+      h: 43
+    - src: "/media/partners/icerik-partnerleri-05.png"
+      alt: "BOVA"
+      w: 56
+      h: 54
+    - src: "/media/partners/icerik-partnerleri-06.png"
+      alt: "Cömert Dinleme"
+      w: 102
+      h: 25
+    - src: "/media/partners/icerik-partnerleri-07.png"
+      alt: "Erişilebilir Her Şey"
+      w: 71
+      h: 51
+    - src: "/media/partners/icerik-partnerleri-08.png"
+      alt: "Evla"
+      w: 90
+      h: 54
+    - src: "/media/partners/icerik-partnerleri-09.png"
+      alt: "Girişimcilik Vakfı"
+      w: 93
+      h: 26
+    - src: "/media/partners/icerik-partnerleri-10.png"
+      alt: "GRID"
+      w: 88
+      h: 26
+    - src: "/media/partners/icerik-partnerleri-11.png"
+      alt: "Habitat"
+      w: 77
+      h: 68
+    - src: "/media/partners/icerik-partnerleri-12.png"
+      alt: "itworks!"
+      w: 106
+      h: 36
+    - src: "/media/partners/icerik-partnerleri-13.png"
+      alt: "Kuş Kolektifi"
+      w: 104
+      h: 28
+    - src: "/media/partners/icerik-partnerleri-14.png"
+      alt: "Levo’nun Tavernası"
+      w: 112
+      h: 51
+    - src: "/media/partners/icerik-partnerleri-15.png"
+      alt: "mezopArt"
+      w: 119
+      h: 35
+    - src: "/media/partners/icerik-partnerleri-16.png"
+      alt: "Mutlu Seramik"
+      w: 81
+      h: 80
+    - src: "/media/partners/icerik-partnerleri-17.png"
+      alt: "mb"
+      w: 79
+      h: 80
+    - src: "/media/partners/icerik-partnerleri-18.png"
+      alt: "Onaranlar Kulübü"
+      w: 66
+      h: 90
+    - src: "/media/partners/icerik-partnerleri-19.png"
+      alt: "pakt"
+      w: 96
+      h: 46
+    - src: "/media/partners/icerik-partnerleri-20.png"
+      alt: "Pantagruel"
+      w: 70
+      h: 70
+    - src: "/media/partners/icerik-partnerleri-21.png"
+      alt: "The Philosophy Works"
+      w: 63
+      h: 53
+    - src: "/media/partners/icerik-partnerleri-22.png"
+      alt: "Türkiye Caz Ağı"
+      w: 72
+      h: 50
+    - src: "/media/partners/icerik-partnerleri-23.png"
+      alt: "Şokopop"
+      w: 130
+      h: 33
+    - src: "/media/partners/icerik-partnerleri-24.png"
+      alt: "Troia"
+      w: 50
+      h: 66
+- key: "medya"
+  tr: "Medya Partnerleri"
+  en: "Media Partners"
+  logos:
+    - src: "/media/partners/medya-01.png"
+      alt: "Apaçık Radyo"
+      w: 113
+      h: 25
+    - src: "/media/partners/medya-02.png"
+      alt: "Aposto!"
+      w: 111
+      h: 40
+    - src: "/media/partners/medya-03.png"
+      alt: "Artistry of Good"
+      w: 76
+      h: 75
+    - src: "/media/partners/medya-04.png"
+      alt: "Artful Living"
+      w: 74
+      h: 70
+    - src: "/media/partners/medya-05.png"
+      alt: "bigumigu"
+      w: 93
+      h: 78
+    - src: "/media/partners/medya-06.png"
+      alt: "Bozcaada Haber"
+      w: 73
+      h: 71
+    - src: "/media/partners/medya-07.png"
+      alt: "Radyo Bozcaada"
+      w: 111
+      h: 44
+    - src: "/media/partners/medya-08.png"
+      alt: "Cazkolik"
+      w: 86
+      h: 85
+    - src: "/media/partners/medya-09.png"
+      alt: "calling"
+      w: 88
+      h: 38
+    - src: "/media/partners/medya-10.png"
+      alt: "Es-mi-yor"
+      w: 78
+      h: 79
+    - src: "/media/partners/medya-11.png"
+      alt: "Dark Blue Notes"
+      w: 89
+      h: 40
+    - src: "/media/partners/medya-12.png"
+      alt: "Inc."
+      w: 108
+      h: 44
+    - src: "/media/partners/medya-13.png"
+      alt: "Oggusto"
+      w: 129
+      h: 28
+    - src: "/media/partners/medya-14.png"
+      alt: "Oksijen"
+      w: 92
+      h: 32
+    - src: "/media/partners/medya-15.png"
+      alt: "Unlimited"
+      w: 130
+      h: 34
+    - src: "/media/partners/medya-16.png"
+      alt: "theMagger"
+      w: 151
+      h: 35
+    - src: "/media/partners/medya-17.png"
+      alt: "Uplifers"
+      w: 99
+      h: 62
+    - src: "/media/partners/medya-18.png"
+      alt: "20’lik"
+      w: 102
+      h: 43
+- key: "mekan"
+  tr: "Mekan"
+  en: "Venues"
+  logos:
+    - src: "/media/partners/mekan-01.png"
+      alt: "Salhane"
+      w: 51
+      h: 73
+    - src: "/media/partners/mekan-02.png"
+      alt: "Ayazma Restaurant"
+      w: 77
+      h: 77
+    - src: "/media/partners/mekan-03.png"
+      alt: "Vahitin Yeri"
+      w: 78
+      h: 75
+    - src: "/media/partners/mekan-04.png"
+      alt: "Habbele"
+      w: 76
+      h: 39
+    - src: "/media/partners/mekan-05.png"
+      alt: "Pavli"
+      w: 109
+      h: 51
+    - src: "/media/partners/mekan-06.png"
+      alt: ""
+      w: 80
+      h: 80
+- key: "bilet"
+  tr: "Bilet"
+  en: "Ticketing"
+  logos:
+    - src: "/media/partners/bilet-01.png"
+      alt: "P Pass"
+      w: 114
+      h: 28
+    - src: "/media/partners/bilet-02.png"
+      alt: "EventPay Pro"
+      w: 97
+      h: 34
+    - src: "/media/partners/bilet-03.png"
+      alt: "iticket"
+      w: 95
+      h: 38
+    - src: "/media/partners/bilet-04.png"
+      alt: "Tickets on Bugece"
+      w: 71
+      h: 38
+    - src: "/media/partners/bilet-05.png"
+      alt: "Bubilet"
+      w: 120
+      h: 39
+    - src: "/media/partners/bilet-06.png"
+      alt: "Biletix"
+      w: 100
+      h: 48
+    - src: "/media/partners/bilet-07.png"
+      alt: "Biletino"
+      w: 104
+      h: 35
+- key: "organizasyon"
+  tr: "Organizasyon"
+  en: "Organisation"
+  logos:
+    - src: "/media/partners/organizasyon-01.png"
+      alt: "3dots"
+      w: 92
+      h: 27
+    - src: "/media/partners/organizasyon-02.png"
+      alt: "KEŞİF"
+      w: 135
+      h: 38
+    - src: "/media/partners/organizasyon-03.png"
+      alt: "alla turca"
+      w: 55
+      h: 41

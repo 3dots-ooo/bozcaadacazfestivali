@@ -1,0 +1,21 @@
+---
+layout: "default"
+lang: "tr"
+title: "Partnerler"
+section: "partnerler"
+alt: "/en/partnerler/"
+permalink: "/partnerler/"
+---
+{%- include hero.html image="/media/wc-1.jpg" title=page.title -%}
+<section class="page-body partners">
+  {%- for s in site.data.partners %}
+  <div class="partner-group">
+    <h2>{% if page.lang == "en" %}{{ s.en }}{% else %}{{ s.tr }}{% endif %}</h2>
+    <ul class="logos">
+      {%- for l in s.logos %}
+      <li><img src="{{ l.src | relative_url }}" alt="{{ l.alt }}" width="{{ l.w }}" height="{{ l.h }}" loading="lazy"></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+</section>
