@@ -166,5 +166,89 @@
   "name": "UN Women",
   "file": "uluslararasi-05.png",
   "src": "UN_Women_English_No_Tag_Blue.png"
+ },
+ "destekciler-01": {
+  "section": "destekciler",
+  "idx": 1,
+  "name": "H2O United",
+  "file": "destekciler-01.png",
+  "src": "H2O.png"
+ },
+ "destekciler-02": {
+  "section": "destekciler",
+  "idx": 2,
+  "name": "Bozcaada App",
+  "file": "destekciler-02.png",
+  "src": "Copy_of_app-yazı-yesil.png"
+ },
+ "destekciler-03": {
+  "section": "destekciler",
+  "idx": 3,
+  "name": "Bozca Live Ada",
+  "file": "destekciler-03.png",
+  "src": "Copy_of_bozcaadalive.pdf"
+ },
+ "destekciler-04": {
+  "section": "destekciler",
+  "idx": 4,
+  "name": "MyClause",
+  "file": "destekciler-04.png",
+  "src": "Copy_of_Copy_of_My_Clause-Mendirek_Pano_Afiş.png"
+ },
+ "destekciler-06": {
+  "section": "destekciler",
+  "idx": 6,
+  "name": "PaperStreet",
+  "file": "destekciler-06.png",
+  "src": "PS_logo.png"
+ },
+ "destekciler-08": {
+  "section": "destekciler",
+  "idx": 8,
+  "name": "3pmetrics",
+  "file": "destekciler-08.png",
+  "src": "kurumsal-3pmetrics_logo.pdf"
+ },
+ "mekan-01": {
+  "section": "mekan",
+  "idx": 1,
+  "name": "Salhane",
+  "file": "mekan-01.png",
+  "src": "Salhane_Logo.pdf"
+ },
+ "mekan-02": {
+  "section": "mekan",
+  "idx": 2,
+  "name": "Ayazma Restaurant",
+  "file": "mekan-02.png",
+  "src": "ayazma_restaurant_logo.jpg"
+ },
+ "mekan-03": {
+  "section": "mekan",
+  "idx": 3,
+  "name": "Vahitin Yeri",
+  "file": "mekan-03.png",
+  "src": "Copy_of_vahititnyeri.png"
+ },
+ "mekan-04": {
+  "section": "mekan",
+  "idx": 4,
+  "name": "Habbele",
+  "file": "mekan-04.png",
+  "src": "habbele_beach_logo.jpg"
+ },
+ "mekan-05": {
+  "section": "mekan",
+  "idx": 5,
+  "name": "Pavli",
+  "file": "mekan-05.png",
+  "src": "pavli_logo.pdf"
+ },
+ "mekan-06": {
+  "section": "mekan",
+  "idx": 6,
+  "name": "Kedi Tapas Lounge",
+  "file": "mekan-06.png",
+  "src": "kedi.png"
  }
 }
