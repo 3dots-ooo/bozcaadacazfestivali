@@ -1,0 +1,16 @@
+name: One-off fetch of partner logos from official websites
+on:
+  push:
+    paths: ['.github/workflows/web-logos.yml']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch logos
+        run: |
+          python3 _partners_work/fetch_logos.py || true
+          git config user.name "logo-fetch"; git config user.email "logo-fetch@users.noreply.github.com"
+          git add _partners_work/web && git commit -m "Logos from official websites (temporary)" && git push
