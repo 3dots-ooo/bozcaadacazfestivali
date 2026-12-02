@@ -26,18 +26,18 @@
   en: "Festival Sponsors"
   size: "md"
   logos:
-    - src: "/media/partners/festival-sponsorlari-01.png"
-      alt: "#KendineHas"
-      w: 900
-      h: 148
-    - src: "/media/partners/festival-sponsorlari-02.png"
-      alt: "Volkswagen"
-      w: 240
-      h: 240
     - src: "/media/partners/festival-sponsorlari-03.png"
       alt: "Brothers"
       w: 900
       h: 122
+    - src: "/media/partners/festival-sponsorlari-02.png"
+      alt: "Volkswagen"
+      w: 240
+      h: 240
+    - src: "/media/partners/festival-sponsorlari-01.png"
+      alt: "#KendineHas"
+      w: 900
+      h: 148
     - src: "/media/partners/festival-sponsorlari-04.png"
       alt: "Tchibo"
       w: 828
