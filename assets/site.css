@@ -140,12 +140,12 @@ p{margin:0 0 1em}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* minimal homepage note, watercolour strips, album note, plain contact */
-.home-note{max-width:46rem;margin:0 auto;padding:clamp(3.5rem,7vw,5.5rem) var(--gutter);text-align:center}
-.home-note p{font-family:var(--display);font-weight:500;font-size:clamp(1.3rem,2.6vw,1.9rem);line-height:1.35;margin:0;color:var(--ink)}
+.home-note{max-width:44rem;margin:0 auto;padding:clamp(3.5rem,7vw,5.5rem) var(--gutter);text-align:center}
+.home-note p{font-family:var(--body);font-weight:400;font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6;color:var(--ink);margin:0}
 .home-note a{color:var(--blue);text-decoration-thickness:.06em;text-underline-offset:.15em}
 .art-strip{margin:0}
 .art-strip img{width:100%;height:clamp(200px,34vw,460px);object-fit:cover}
-.album-note{max-width:44rem;margin:2rem auto 0;text-align:center;font-size:.98rem;line-height:1.6;color:var(--grey)}
+.album-note{max-width:44rem;margin:2rem auto 0;text-align:center;font-family:var(--body);font-weight:400;font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6;color:var(--ink)}
 .contact-plain{max-width:46rem;margin:0 auto;padding:0 var(--gutter);text-align:center}
 
 /* partners page */
