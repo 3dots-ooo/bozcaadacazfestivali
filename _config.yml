@@ -20,4 +20,4 @@ defaults:
   - scope: {path: "", type: kesif}
     values: {layout: kesif-event, lang: tr}
 # Off the site for now (2026 pages), kept here to bring back later
-exclude: [README.md, _scrape, media-list.txt, program.html, en/program.html, kesif.html, en/kesif.html, 10-yil.html, en/10-yil.html, partnerler.html, en/partnerler.html]
+exclude: [README.md, _scrape, media-list.txt, program.html, en/program.html, kesif.html, en/kesif.html, 10-yil.html, en/10-yil.html]
