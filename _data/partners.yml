@@ -2,7 +2,7 @@
 - key: "katkilariyla"
   tr: "Katkılarıyla"
   en: "With the contribution of"
-  size: "md"
+  size: "xl"
   logos:
     - src: "/media/partners/katkilariyla-01.png"
       alt: "T.C. Kültür ve Turizm Bakanlığı"
